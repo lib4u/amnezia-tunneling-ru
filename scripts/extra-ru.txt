@@ -1,0 +1,5 @@
+# Российские подсети, которых нет в v2fly/geoip ru.txt.
+# Подмешиваются к ru.txt перед сборкой amnezia-ip.json и amnezia-ip-lite.json.
+
+# drom.ru, auto.drom.ru (185.65.149.115): в ru.txt есть только 185.65.149.0/26 и .64/28
+185.65.148.0/22
